@@ -1,0 +1,26 @@
+#include <windows.h>
+#include "../config.h"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_DLL
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904E4"
+    BEGIN
+      VALUE "CompanyName", PLUG_MFR
+      VALUE "FileDescription", PLUG_NAME
+      VALUE "FileVersion", PLUG_VERSION_STR
+      VALUE "LegalCopyright", PLUG_COPYRIGHT_STR
+      VALUE "ProductName", PLUG_NAME
+      VALUE "ProductVersion", PLUG_VERSION_STR
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1252
+  END
+END

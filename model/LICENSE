@@ -1,0 +1,25 @@
+DeSmack Model License
+
+Copyright (c) 2026 WhyNotYT. All rights reserved.
+
+This licence covers the prebuilt model libraries in this folder (libdesmack_model.a) and the neural network inside them,
+including its weights and structure ("the Model"), both on their own and as part of a compiled plugin. It does not cover
+the rest of this repository, nor the header desmack_model.h, which are under the MIT License in the root folder.
+
+You may, free of charge:
+
+- use the Model as part of DeSmack or a modified version of DeSmack, on any audio, for private and commercial work;
+- copy and redistribute the Model, unmodified and with this licence, as part of DeSmack or a modified version of it.
+
+You may not, without written permission:
+
+- extract, decompile or otherwise recover the weights or structure of the Model, except where the law allows it regardless;
+- use the Model to train or build another model;
+- modify the Model, or use or distribute it in anything other than DeSmack or a modified version of DeSmack.
+
+Audio you process with DeSmack is yours. This licence makes no claim to it.
+
+THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE MODEL
+OR ITS USE.
